@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "lTj8wdQoTgU=",
+  "success": true,
+  "projectFilePath": "C:\\FLIPNEO\\learning-manoj\\kafka-with-mongodb\\Producer\\Producer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PATELM03\\.nuget\\packages\\confluent.kafka\\2.14.0\\confluent.kafka.2.14.0.nupkg.sha512",
+    "C:\\Users\\PATELM03\\.nuget\\packages\\librdkafka.redist\\2.14.0\\librdkafka.redist.2.14.0.nupkg.sha512"
+  ],
+  "logs": []
+}
