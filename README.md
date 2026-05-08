@@ -11,7 +11,7 @@ It shows how to:
 
 ## 🚀 Tech Stack
 
-- Node.js
+- C#
 - Apache Kafka
 - MongoDB
 - Express (if used)
