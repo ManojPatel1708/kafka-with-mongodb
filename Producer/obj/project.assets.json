@@ -201,7 +201,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "confluent.kafka >= 2.14.0"
+      "Confluent.Kafka >= 2.14.0"
     ]
   },
   "packageFolders": {
@@ -255,7 +255,7 @@
       "net10.0": {
         "targetAlias": "net10.0",
         "dependencies": {
-          "confluent.kafka": {
+          "Confluent.Kafka": {
             "target": "Package",
             "version": "[2.14.0, )"
           }
@@ -276,7 +276,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
